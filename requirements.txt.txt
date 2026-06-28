@@ -1,0 +1,4 @@
+PyOpenGL
+PyOpenGL_accelarate
+numpy
+Pillow
